@@ -1,0 +1,381 @@
+/* Paleta de colores y estilos globales */
+:root {
+  --color-fondo: #ffefd0;
+  --color-texto-principal: #2c2c2c;
+  --color-texto-secundario: #555555;
+  --color-primario: #8c2d19; /* Tono terracota académico */
+  --color-acentuado: #d4a373;
+  --color-borde: #dbceb2;
+}
+
+body {
+  margin: 0;
+  font-family: 'Georgia', serif;
+  background-color: var(--color-fondo);
+  color: var(--color-texto-principal);
+  line-height: 1.6;
+}
+
+/* Navegación */
+.barra-navegacion {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem 10%;
+  background-color: var(--color-fondo);
+  border-bottom: 1px solid var(--color-borde);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo-navegacion {
+  font-size: 1.2rem;
+  font-weight: bold;
+  letter-spacing: 1px;
+  color: var(--color-texto-principal);
+}
+
+.imagen-logo-navbar {
+  width: 40px;
+  height: 40px;
+}
+
+.menu-navegacion {
+  display: flex;
+  list-style: none;
+  gap: 2rem;
+  margin: 0;
+  padding: 0;
+}
+
+.boton-navegacion {
+  background: none;
+  border: none;
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  cursor: pointer;
+  color: var(--color-texto-secundario);
+  transition: color 0.3s ease;
+}
+
+.boton-navegacion:hover,
+.boton-navegacion.activo {
+  color: var(--color-primario);
+  font-weight: bold;
+}
+
+/* Página de Inicio */
+.contenedor-inicio {
+  display: flex;
+  flex-direction: row; /* Layout horizontal en escritorio */
+  align-items: center;
+  justify-content: center;
+  min-height: 80vh;
+  text-align: left;
+  padding: 2rem 10%;
+  gap: 4rem;
+}
+
+.bloque-texto-inicio {
+  flex: 1;
+}
+
+.foto-principal-inicio {
+  max-width: 350px;
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.nombre-inicio {
+  font-size: 3rem;
+  margin-bottom: 0.5rem;
+  font-weight: normal;
+  line-height: 1.2;
+}
+
+.subtitulo-inicio {
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+  font-size: 1.1rem;
+  color: var(--color-texto-secundario);
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+/* Página Acerca de Mí */
+.contenedor-acerca-de-mi {
+  display: flex;
+  gap: 4rem;
+  max-width: 1000px;
+  margin: 4rem auto;
+  padding: 0 2rem;
+  align-items: center;
+}
+
+.columna-foto-acerca-de-mi {
+  flex: 1;
+}
+
+.foto-frontal-acerca-de-mi {
+  width: 300px;
+  max-height: 100%;
+  object-fit: cover;
+  border-radius: 4px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.columna-texto-acerca-de-mi {
+  flex: 2;
+}
+
+.titulo-acerca-de-mi {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+  color: var(--color-primario);
+}
+
+.texto-acerca-de-mi {
+  font-size: 1.05rem;
+  color: var(--color-texto-secundario);
+  text-align: justify;
+}
+
+/* Página de Portafolio */
+.contenedor-portafolio {
+  max-width: 1000px;
+  margin: 4rem auto;
+  padding: 0 2rem;
+}
+
+.titulo-portafolio {
+  font-size: 2rem;
+  margin-bottom: 3rem;
+  text-align: center;
+  color: var(--color-primario);
+}
+
+.fila-portafolio {
+  display: flex;
+  gap: 3rem;
+  margin-bottom: 4rem;
+  align-items: center;
+  border-bottom: 1px solid var(--color-borde);
+  padding-bottom: 4rem;
+}
+
+.fila-portafolio:last-child {
+  border-bottom: none;
+}
+
+.columna-izquierda-portafolio {
+  flex: 1;
+}
+
+.imagen-evidencia-portafolio {
+  width: 100%;
+  height: 250px; /* Evita colapsos de altura en flexbox */
+  object-fit: cover;
+  border-radius: 4px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.columna-derecha-portafolio {
+  flex: 1.5;
+}
+
+.item-titulo-portafolio {
+  font-size: 1.4rem;
+  margin-top: 0;
+  margin-bottom: 1rem;
+}
+
+.item-descripcion-portafolio {
+  font-size: 1rem;
+  color: var(--color-texto-secundario);
+}
+
+/* Página de Contacto */
+.contenedor-contacto {
+  max-width: 600px;
+  margin: 6rem auto;
+  text-align: center;
+  padding: 0 2rem;
+}
+
+.titulo-contacto {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: var(--color-primario);
+}
+
+.bajada-contacto {
+  font-size: 1.1rem;
+  color: var(--color-texto-secundario);
+  margin-bottom: 3rem;
+}
+
+.bloque-iconos-contacto {
+  display: flex;
+  justify-content: center;
+  gap: 4rem;
+}
+
+.enlace-contacto {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-decoration: none;
+  color: var(--color-texto-principal);
+  transition: transform 0.2s ease;
+}
+
+.enlace-contacto:hover {
+  transform: translateY(-5px);
+}
+
+.icono-flaticon {
+  width: 50px;
+  height: 50px;
+  margin-bottom: 0.5rem;
+}
+
+.texto-enlace-contacto {
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--color-texto-secundario);
+}
+
+/* Footer */
+.pie-de-pagina {
+  text-align: center;
+  padding: 2rem;
+  border-top: 1px solid var(--color-borde);
+  background-color: var(--color-fondo);
+  margin-top: auto;
+}
+
+.texto-pie-de-pagina {
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+  font-size: 0.8rem;
+  color: var(--color-texto-secundario);
+  letter-spacing: 1px;
+}
+
+/* Transiciones de Vista */
+@keyframes aparecer {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes desaparecer {
+  from { opacity: 1; }
+  to { opacity: 0; }
+}
+
+::view-transition-old(root) {
+  animation: desaparecer 0.5s ease-out;
+}
+
+::view-transition-new(root) {
+  animation: aparecer 0.5s ease-in;
+}
+
+/* ==========================================================================
+   SISTEMA RESPONSIVO (MEDIA QUERIES)
+   ========================================================================== */
+
+/* 1. Tablets y Pantallas Medianas (Laptops pequeñas) */
+@media (max-width: 992px) {
+  .barra-navegacion {
+    padding: 1.5rem 5%;
+  }
+  .contenedor-inicio {
+    padding: 2rem 5%;
+    gap: 2rem;
+  }
+  .nombre-inicio {
+    font-size: 2.3rem;
+  }
+  .contenedor-acerca-de-mi, .fila-portafolio {
+    gap: 2.5rem;
+  }
+}
+
+/* 2. Smartphones Grandes y Tablets en Vertical */
+@media (max-width: 768px) {
+  .barra-navegacion {
+    flex-direction: column;
+    gap: 1.2rem;
+    padding: 1.5rem 2rem;
+  }
+  
+  .menu-navegacion {
+    gap: 1.2rem;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .contenedor-inicio {
+    flex-direction: column; /* Cambia de fila a columna */
+    text-align: center;
+    margin-top: 2rem;
+  }
+  
+  .foto-principal-inicio {
+    max-width: 280px;
+    order: -1; /* Asegura que la foto quede arriba del nombre en móvil */
+  }
+
+  .contenedor-acerca-de-mi {
+    flex-direction: column;
+    margin: 2rem auto;
+  }
+
+  .foto-frontal-acerca-de-mi {
+    max-height: 300px;
+    width: auto;
+  }
+
+  .fila-portafolio {
+    flex-direction: column;
+    gap: 1.5rem;
+    padding-bottom: 2.5rem;
+    margin-bottom: 2.5rem;
+  }
+
+  .imagen-evidencia-portafolio {
+    height: 200px; /* Reducción de la imagen del portafolio en móvil */
+  }
+
+  .bloque-iconos-contacto {
+    gap: 2.5rem;
+  }
+}
+
+/* 3. Smartphones Pequeños (Optimización extrema de espacio) */
+@media (max-width: 576px) {
+  .nombre-inicio {
+    font-size: 1.8rem;
+  }
+
+  /* ESCONDER FOTO: Oculta la imagen de la biografía para ahorrar scroll */
+  .columna-foto-acerca-de-mi {
+    display: none;
+  }
+
+  .titulo-acerca-de-mi, .titulo-portafolio, .titulo-contacto {
+    font-size: 1.6rem;
+  }
+
+  .bloque-iconos-contacto {
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+  }
+}
